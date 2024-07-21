@@ -111,6 +111,5 @@ Piano Concerto No. 1 by Tchaikovsky.
 + What’s the difference between Official and Redux?
 Redux’s timeline is from 1857-2050, and to achieve this goal, they aim for a sandbox play-style with a priority of generic mechanics over unique content
 Currently, they have institutions, a working but not completed economy system, revamped tech tree, among other minor notables.
-
-Official’s timeline is from 1857-1930, and we aim for a choose-your-own-adventure play-style, with a priority of unique content for nations.
+Our timeline is from 1857-1930, and we aim for a choose-your-own-adventure play-style, with a priority of unique content for nations.
 Currently, we have greatly expanded content for Russia, Italy, South America, the Balkans, among other minor notables. 
