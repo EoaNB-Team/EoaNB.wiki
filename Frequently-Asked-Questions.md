@@ -1,13 +1,15 @@
 ## GENERAL
-+ Is this mod compatible with the latest HOI4 update, 1.14.* Avalanche?
++ Is this mod compatible with the latest HOI4 update, 1.16.* Operation Brainstorm?
 Yes.
 
-+ Is this mod compatible with the latest DLC, Trial of Allegiance?
++ Is this mod compatible with the latest DLC, Graveyard of Empires?
 It is, yes! 
 
-+ What's this "Sanguis in Harenis" all these people are talking about?
++ What's this "Ad Maiora" all these people are talking about?
 It is the name of our next major update.
-Ars Belica (AB): 0.4.0 (Current)
+Ad Maiora (AM): 0.6.0 (future)
+Sanguis in Harenis (SH): 0.5.0 (current)
+Ars Belica (AB): 0.4.0 (previous)
 Terra Slavica (TS): 0.3.0 (previous)
 Ver Tersus (VT): 0.2.7 (previous)
 Pax Orientalis (Pax): 0.2.5 (previous)
@@ -69,15 +71,6 @@ Once a year an event triggers asking you to hold a speech, which option to pick 
 
 + Is there a console command to increase Political Stability?
 "event pssystem.17" will give you +2 PS.
-
-+ What is this "DCI" and how do I lower it?
-DCI stands for "Detrimental Colonial Impact." It represents how detrimental policies by colonizing/invading forces have affected the region. This includes the suppression of native peoples and slavery. You can't do anything to manually reduce it whenever you want. There are, however, events that will appear and some focuses that will allow you to either increase or decrease DCI.
-
-+ Why am I being junta'd by my own military every once in a while?
-A junta appears if you let your Military High Command (MHC) get too powerful. Disable or fire your military advisors and let the power level of your high brass sink. Check the in-game wiki for more info.
-
-+ The game won't let me research Colonialism!/How do I become a colonial power?
-Colonizing Africa is locked behind the Berlin Conference (which fires in the 1880s) and is restricted to a select list of European majors as well as the Quinine tech found in the climate section of the Infantry research tab. If you don't want these restrictions applied to you, a suggestion for bypassing our requirements is unlocking the Colonialism tech using the 'research_on_click' command/cheat. That first tech should allow you to participate in the Scramble for Africa.
 
 ## TROUBLESHOOTING
 + Why does the GitHub version lag so much?
